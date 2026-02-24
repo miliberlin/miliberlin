@@ -22,9 +22,10 @@ Frontend enthusiast at **[Checkly](https://www.checklyhq.com/)**, working fully 
 ## When I'm not coding
 
 - 🍵 Probably hunting for the best matcha in town
-- 🥾 Hiking trails and collecting passport stamps
-- 🚴 Recently got into gravel biking — crushing flat roads, getting crushed by hills
+- 🥾 Hiking trails and frequent traveler
+- 🚴 Recently got into gravel biking - enjoying nature but getting crushed by hills
 
 ## Let's connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/michelle-liebheit/)
+- 🌐 [Personal website](https://www.michelleliebheit.com/)
