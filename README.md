@@ -1,18 +1,21 @@
 # Hey, I'm Michelle! 👋
 
-Frontend enthusiast at **[Checkly](https://www.checklyhq.com/)**, working fully remote from Berlin. Building monitoring tools that make developers' lives easier.
+Frontend engineer in Berlin, open to my next opportunity 🔍 Previously, I spent 4.5 years at [Checkly](https://www.checklyhq.com/), building monitoring tools that help developers do their best work.
 
-## About me
+I care about the details that make software feel clear and dependable: thoughtful interfaces, accessible experiences, and design systems that help teams ship consistently. I enjoy working across product and engineering, from shaping an idea to building and refining it with users in mind.
 
-- 🎯 Product-focused engineer who believes great UX is non-negotiable
-- 💚 Frontend is where my heart is (but I dabble in the backend too)
-- 🎭 Playwright is my go-to for E2E testing
-- 🗣️ Fluent in English and German
+## What I bring
+
+- 🎯 I love building intuitive, thoughtful product experiences. Vue and TypeScript are my current go-to tools, and I'm happy to work with new technologies.
+- 💚 I'm a big fan of design systems: reusable UI foundations that give products a consistent feel and help engineering teams deliver consistent design quality.
+- 🧭 I bring product thinking to engineering, connecting user needs with product goals and implementation.
+- 🗣️ Fluent in English and German, conversational in Japanese
 
 ## Tech I work with
 
 ![Vue](https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Pinia](https://img.shields.io/badge/-Pinia-FFD859?style=flat-square&logo=pinia.js&logoColor=black)
@@ -22,8 +25,8 @@ Frontend enthusiast at **[Checkly](https://www.checklyhq.com/)**, working fully 
 ## When I'm not coding
 
 - 🍵 Probably hunting for the best matcha in town
-- 🥾 Hiking trails and frequent traveler
-- 🚴 Recently got into gravel biking - enjoying nature but getting crushed by hills
+- 🥾 Out hiking, biking, or traveling
+- 🏺 Recently got obsessed with learning how to make ceramics
 
 ## Let's connect
 
